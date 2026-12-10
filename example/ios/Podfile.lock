@@ -14,9 +14,9 @@ EXTERNAL SOURCES:
     :path: ".symlinks/plugins/manage_calendar_events/ios"
 
 SPEC CHECKSUMS:
-  Flutter: e0871f40cf51350855a761d2e70bf5af5b9b5de7
+  Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
   manage_calendar_events: 4a7e9a83a399db728c86429dddae64c75ba0ed90
 
-PODFILE CHECKSUM: 4305caec6b40dde0ae97be1573c53de1882a07e5
+PODFILE CHECKSUM: a94ab35667b92b19b88daa9ab1a055b608a26c3e
 
 COCOAPODS: 1.16.2

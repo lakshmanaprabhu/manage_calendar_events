@@ -1,3 +1,7 @@
+## 2.2.1
+* Fix a `ClassCastException` on Android when `createCalendar` is called with an opaque `color`: the ARGB value exceeds a 32-bit int, so it arrives as a `Long`
+* Add `example/example.md`, a walkthrough of the whole API, shown on pub.dev's Example tab
+* Example app: builds with Xcode 27 (iOS 15.0 minimum), uses the iOS UIScene lifecycle, and includes the iOS 17 `NSCalendarsFullAccessUsageDescription` key
 ## 2.2.0
 * Add `createCalendar`/`deleteCalendar` (closes #38, #20): create local, non-synced calendars and delete them again. `deleteCalendar` only ever succeeds on a local calendar (e.g. one this plugin created) — it can never delete a user's real synced Google/iCloud calendar
 * Add `isLocal` to `Calendar`, alongside the existing `isReadOnly`

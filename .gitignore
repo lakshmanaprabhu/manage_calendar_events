@@ -9,7 +9,6 @@ example/.packages
 example/android/android.iml
 example/android/gradlew
 example/android/local.properties
-example/ios/Podfile
 .dart_tool
 .flutter-plugins-dependencies
 Flutter.podspec
@@ -22,3 +21,4 @@ android/gradle/wrapper/gradle-wrapper.jar
 android/manage_calendar_events.iml
 android/manage_calendar_events_android.iml
 doc/api
+/build/
