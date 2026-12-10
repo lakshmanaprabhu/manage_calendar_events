@@ -1,16 +1,9 @@
-# manage_calendar_events_example
+# manage_calendar_events example
 
-Demonstrates how to use the manage_calendar_events plugin.
+A small app that uses every part of the
+[manage_calendar_events](https://pub.dev/packages/manage_calendar_events) plugin:
+permissions, listing and creating calendars, and reading, creating, updating and
+deleting events, reminders and attendees.
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://flutter.dev/docs/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://flutter.dev/docs/cookbook)
-
-For help getting started with Flutter, view our
-[online documentation](https://flutter.dev/docs), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Run it from this folder with `flutter run`. For a code-only walkthrough, see
+[example.md](example.md).

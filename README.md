@@ -29,7 +29,7 @@ A Flutter plugin for reading, creating, updating, and deleting device calendar e
 
 ```yaml
 dependencies:
-  manage_calendar_events: ^2.1.2
+  manage_calendar_events: ^2.2.1
 ```
 
 ### 2. Android setup
