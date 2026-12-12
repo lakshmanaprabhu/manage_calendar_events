@@ -29,7 +29,7 @@ A Flutter plugin for reading, creating, updating, and deleting device calendar e
 
 ```yaml
 dependencies:
-  manage_calendar_events: ^2.2.1
+  manage_calendar_events: ^2.2.2
 ```
 
 ### 2. Android setup
@@ -70,6 +70,8 @@ if (!granted) {
   await _calendarPlugin.requestPermissions();
 }
 ```
+
+On Android, `requestPermissions()` returns as soon as the system dialog opens, not when the user answers ([#50](https://github.com/lakshmanaprabhu/manage_calendar_events/issues/50)). Check `hasPermissions()` again when your app resumes, for example with `AppLifecycleListener(onResume: ...)`.
 
 ### List calendars
 
