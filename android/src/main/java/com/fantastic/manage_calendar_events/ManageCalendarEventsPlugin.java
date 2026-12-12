@@ -127,8 +127,13 @@ public class ManageCalendarEventsPlugin implements FlutterPlugin, ActivityAware,
             boolean hasAlarm = call.argument("hasAlarm");
             CalendarEvent event = new CalendarEvent(eventId, title, description, startDate,
                     endDate, location, url, isAllDay, hasAlarm);
+            Number reminderMinutes = call.argument("reminder");
+            if (reminderMinutes != null) {
+                event.setReminder(new CalendarEvent.Reminder(reminderMinutes.longValue()));
+            }
             operations.createUpdateEvent(calendarId, event);
-            if (call.hasArgument("attendees")) {
+            // Dart always sends the key, with null when there are no attendees.
+            if (call.argument("attendees") != null) {
                 addAttendees(event.getEventId(), call);
             }
             result.success(event.getEventId());

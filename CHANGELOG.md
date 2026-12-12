@@ -1,3 +1,6 @@
+## 2.2.2
+* Fix: on Android, `createEvent`/`updateEvent` without attendees saved the event and then failed with a `NullPointerException`, so the call returned null instead of the event id
+* Fix: on Android, `createEvent`/`updateEvent` ignored the event's `reminder`; it is now written with the event, as on iOS
 ## 2.2.1
 * Fix a `ClassCastException` on Android when `createCalendar` is called with an opaque `color`: the ARGB value exceeds a 32-bit int, so it arrives as a `Long`
 * Add `example/example.md`, a walkthrough of the whole API, shown on pub.dev's Example tab
